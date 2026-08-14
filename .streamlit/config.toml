@@ -1,0 +1,11 @@
+[theme]
+# Tokens pulled directly from the ECB Data Portal's own CSS (--primary,
+# --secondary, --light, --dark custom properties and computed body/h1
+# styles), so the app reads as the same restrained "official statistics
+# portal" look: white background, one muted blue, light gray, no
+# gradients or shadows.
+primaryColor = "#3e70a2"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#edf3f6"
+textColor = "#252525"
+font = "sans serif"

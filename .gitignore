@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+
+# Local tool config and interview-prep working notes -- not part of the
+# public deliverable.
+.claude/
+pricing_tool_proposal.md
+glossary.md
+misc/
