@@ -88,27 +88,3 @@ def ecb_style_curve_chart(curve: DiscountCurve, title: str = "Discount curve —
         )
     )
     return _ecb_layout(fig, title, "Maturity (years)", "Zero rate (%)")
-
-
-def ecb_style_shock_chart(
-    shocks_bp: list, fair_values: list, base_value: float, title: str = "Rate-shock scenario"
-) -> go.Figure:
-    """Bar chart of fair value under a set of parallel curve shocks (in
-    basis points), with a dashed reference line at the unshocked (0bp)
-    fair value so the size of each move is easy to read at a glance."""
-    labels = [f"{bp:+d}bp" for bp in shocks_bp]
-
-    fig = go.Figure()
-    fig.add_trace(
-        go.Bar(
-            x=labels,
-            y=fair_values,
-            marker_color=ECB_BLUE,
-        )
-    )
-    fig.add_hline(
-        y=base_value,
-        line=dict(color=ECB_TEXT, width=1, dash="dash"),
-        opacity=0.5,
-    )
-    return _ecb_layout(fig, title, "Parallel curve shock", "Fair value")

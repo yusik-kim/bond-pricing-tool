@@ -4,3 +4,4 @@ pandas
 pytest
 streamlit
 plotly
+playwright
