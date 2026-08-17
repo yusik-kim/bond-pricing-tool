@@ -1,7 +1,3 @@
-# System libraries Playwright's headless Chromium needs on a Debian/Ubuntu
-# host (e.g. Streamlit Community Cloud). Not needed for local Windows/macOS
-# dev -- `playwright install chromium` there bundles what it needs. This
-# file is only read by apt-based deployment platforms.
 libnss3
 libnspr4
 libatk1.0-0
